@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T14:19:39.902Z",
+  "updated_at": "2026-12-20T18:38:55.218Z",
   "airport_count": 36,
   "active_count": 28,
   "airports": [
@@ -10,48 +10,48 @@
       "checkpoints": [
         {
           "name": "Domestic – Main",
+          "waitMinutes": 3,
+          "status": "open",
+          "lanes": [
+            "Standard"
+          ],
+          "lastUpdated": "2026-12-20T18:38:44.267Z"
+        },
+        {
+          "name": "Domestic – North",
           "waitMinutes": 7,
           "status": "open",
           "lanes": [
             "Standard"
           ],
-          "lastUpdated": "2026-12-20T14:17:43.644Z"
-        },
-        {
-          "name": "Domestic – North",
-          "waitMinutes": 27,
-          "status": "open",
-          "lanes": [
-            "Standard"
-          ],
-          "lastUpdated": "2026-12-20T14:17:43.644Z"
+          "lastUpdated": "2026-12-20T18:38:44.267Z"
         },
         {
           "name": "Domestic – Lower North",
-          "waitMinutes": 8,
+          "waitMinutes": 4,
           "status": "open",
           "lanes": [
             "Standard"
           ],
-          "lastUpdated": "2026-12-20T14:17:43.644Z"
+          "lastUpdated": "2026-12-20T18:38:44.267Z"
         },
         {
           "name": "Domestic – South",
-          "waitMinutes": 2,
+          "waitMinutes": 0,
           "status": "open",
           "lanes": [
             "Standard"
           ],
-          "lastUpdated": "2026-12-20T14:17:43.644Z"
+          "lastUpdated": "2026-12-20T18:38:44.267Z"
         },
         {
           "name": "International – International Main",
-          "waitMinutes": 8,
+          "waitMinutes": 9,
           "status": "open",
           "lanes": [
             "Standard"
           ],
-          "lastUpdated": "2026-12-20T14:17:43.644Z"
+          "lastUpdated": "2026-12-20T18:38:44.267Z"
         }
       ],
       "error": null
@@ -68,7 +68,7 @@
           "lanes": [
             "Standard"
           ],
-          "lastUpdated": "2026-12-20T14:17:43.937Z"
+          "lastUpdated": "2026-12-20T18:38:43.878Z"
         }
       ],
       "error": null
@@ -80,10 +80,10 @@
       "checkpoints": [
         {
           "name": "Checkpoint 1: A Gates",
-          "waitMinutes": 16,
+          "waitMinutes": 22,
           "status": "open",
           "lanes": [],
-          "lastUpdated": "2026-12-20T14:16:00.000Z"
+          "lastUpdated": "2026-12-20T18:37:00.000Z"
         },
         {
           "name": "Checkpoint 1: A Gates",
@@ -92,55 +92,55 @@
           "lanes": [
             "TSA Pre✓"
           ],
-          "lastUpdated": "2026-12-20T14:16:02.499Z"
+          "lastUpdated": "2026-12-20T18:37:00.000Z"
         },
         {
           "name": "Checkpoint 2: A Gates PreCheck Only",
-          "waitMinutes": 3,
+          "waitMinutes": 7,
           "status": "open",
           "lanes": [
             "TSA Pre✓"
           ],
-          "lastUpdated": "2026-12-20T14:16:00.000Z"
+          "lastUpdated": "2026-12-20T18:37:00.000Z"
         },
         {
           "name": "Checkpoint 3: Gates B1 - B22",
           "waitMinutes": 8,
           "status": "open",
           "lanes": [],
-          "lastUpdated": "2026-12-20T14:15:30.000Z"
+          "lastUpdated": "2026-12-20T18:36:30.000Z"
         },
         {
           "name": "Checkpoint 3: Gates B1 - B22",
-          "waitMinutes": 4,
+          "waitMinutes": 5,
           "status": "open",
           "lanes": [
             "TSA Pre✓"
           ],
-          "lastUpdated": "2026-12-20T14:15:30.000Z"
-        },
-        {
-          "name": "Checkpoint 4: Gates B23 - 40",
-          "waitMinutes": 7,
-          "status": "open",
-          "lanes": [],
-          "lastUpdated": "2026-12-20T14:15:30.000Z"
+          "lastUpdated": "2026-12-20T18:36:30.000Z"
         },
         {
           "name": "Checkpoint 4: Gates B23 - 40",
           "waitMinutes": 3,
           "status": "open",
+          "lanes": [],
+          "lastUpdated": "2026-12-20T18:37:00.000Z"
+        },
+        {
+          "name": "Checkpoint 4: Gates B23 - 40",
+          "waitMinutes": 5,
+          "status": "open",
           "lanes": [
             "TSA Pre✓"
           ],
-          "lastUpdated": "2026-12-20T14:15:36.682Z"
+          "lastUpdated": "2026-12-20T18:37:00.000Z"
         },
         {
           "name": "Checkpoint 5: Terminal C",
-          "waitMinutes": 22,
+          "waitMinutes": 12,
           "status": "open",
           "lanes": [],
-          "lastUpdated": "2026-12-20T14:15:44.157Z"
+          "lastUpdated": "2026-12-20T18:37:01.902Z"
         },
         {
           "name": "Checkpoint 5: Terminal C",
@@ -149,30 +149,30 @@
           "lanes": [
             "TSA Pre✓"
           ],
-          "lastUpdated": "2026-12-20T14:16:00.000Z"
+          "lastUpdated": "2026-12-20T18:37:00.000Z"
         },
         {
           "name": "Checkpoint 6: All E Gates",
-          "waitMinutes": 12,
-          "status": "open",
+          "waitMinutes": null,
+          "status": "closed",
           "lanes": [],
-          "lastUpdated": "2026-12-20T14:15:30.000Z"
+          "lastUpdated": "2026-12-20T18:37:00.000Z"
         },
         {
           "name": "Checkpoint 7: All E Gates",
-          "waitMinutes": 11,
+          "waitMinutes": 20,
           "status": "open",
           "lanes": [],
-          "lastUpdated": "2026-12-20T14:15:45.522Z"
+          "lastUpdated": "2026-12-20T18:37:00.000Z"
         },
         {
           "name": "Checkpoint 7: All E Gates",
-          "waitMinutes": 7,
+          "waitMinutes": 0,
           "status": "open",
           "lanes": [
             "TSA Pre✓"
           ],
-          "lastUpdated": "2026-12-20T14:15:30.000Z"
+          "lastUpdated": "2026-12-20T18:37:00.000Z"
         }
       ],
       "error": null
@@ -333,7 +333,7 @@
           "lanes": [
             "All Passengers"
           ],
-          "lastUpdated": "2026-12-20T14:17:43.488Z"
+          "lastUpdated": "2026-12-20T18:38:43.721Z"
         },
         {
           "name": "Central Checkpoint",
@@ -343,7 +343,7 @@
             "Standard",
             "TSA Pre✓"
           ],
-          "lastUpdated": "2026-12-20T14:17:43.488Z"
+          "lastUpdated": "2026-12-20T18:38:43.721Z"
         },
         {
           "name": "South Checkpoint",
@@ -352,7 +352,7 @@
           "lanes": [
             "All Passengers"
           ],
-          "lastUpdated": "2026-12-20T14:17:43.488Z"
+          "lastUpdated": "2026-12-20T18:38:43.721Z"
         }
       ],
       "error": null
@@ -364,12 +364,12 @@
       "checkpoints": [
         {
           "name": "Checkpoint 1",
-          "waitMinutes": 5,
+          "waitMinutes": 4,
           "status": "open",
           "lanes": [
             "Standard"
           ],
-          "lastUpdated": "2026-12-20T14:15:01.000Z"
+          "lastUpdated": "2026-12-20T18:35:02.000Z"
         },
         {
           "name": "Checkpoint 2",
@@ -378,7 +378,7 @@
           "lanes": [
             "Standard"
           ],
-          "lastUpdated": "2026-12-20T14:15:01.000Z"
+          "lastUpdated": "2026-12-20T18:35:02.000Z"
         },
         {
           "name": "Checkpoint 2",
@@ -387,16 +387,16 @@
           "lanes": [
             "TSA Pre✓"
           ],
-          "lastUpdated": "2026-12-20T14:15:01.000Z"
+          "lastUpdated": "2026-12-20T18:35:02.000Z"
         },
         {
           "name": "Checkpoint 3",
-          "waitMinutes": 4,
+          "waitMinutes": 3,
           "status": "open",
           "lanes": [
             "Standard"
           ],
-          "lastUpdated": "2026-12-20T14:15:01.000Z"
+          "lastUpdated": "2026-12-20T18:35:02.000Z"
         }
       ],
       "error": null
@@ -408,19 +408,19 @@
       "checkpoints": [
         {
           "name": "CVG Checkpoint",
-          "waitMinutes": 7,
+          "waitMinutes": 4,
           "status": "open",
           "lanes": [],
-          "lastUpdated": "2026-12-20T14:14:00.000Z"
+          "lastUpdated": "2026-12-20T18:34:00.000Z"
         },
         {
           "name": "CVG Checkpoint",
-          "waitMinutes": 2,
+          "waitMinutes": 5,
           "status": "open",
           "lanes": [
             "TSA Pre✓"
           ],
-          "lastUpdated": "2026-12-20T14:14:00.000Z"
+          "lastUpdated": "2026-12-20T18:34:00.000Z"
         }
       ],
       "error": null
@@ -444,7 +444,7 @@
           "lanes": [
             "General"
           ],
-          "lastUpdated": "2026-12-20T14:17:43.986Z"
+          "lastUpdated": "2026-12-20T18:38:44.209Z"
         },
         {
           "name": "Terminal 2 South",
@@ -453,7 +453,7 @@
           "lanes": [
             "General"
           ],
-          "lastUpdated": "2026-12-20T14:17:43.986Z"
+          "lastUpdated": "2026-12-20T18:38:44.209Z"
         },
         {
           "name": "Terminal 2 South (PreCheck)",
@@ -462,25 +462,25 @@
           "lanes": [
             "TSA PreCheck"
           ],
-          "lastUpdated": "2026-12-20T14:17:43.986Z"
+          "lastUpdated": "2026-12-20T18:38:44.209Z"
         },
         {
           "name": "Terminal 2 North",
-          "waitMinutes": 16,
+          "waitMinutes": 5,
           "status": "open",
           "lanes": [
             "General"
           ],
-          "lastUpdated": "2026-12-20T14:17:43.986Z"
+          "lastUpdated": "2026-12-20T18:38:44.209Z"
         },
         {
           "name": "Terminal 2 North (PreCheck)",
-          "waitMinutes": 5,
+          "waitMinutes": 6,
           "status": "open",
           "lanes": [
             "TSA PreCheck"
           ],
-          "lastUpdated": "2026-12-20T14:17:43.986Z"
+          "lastUpdated": "2026-12-20T18:38:44.209Z"
         }
       ],
       "error": null
@@ -495,39 +495,39 @@
           "waitMinutes": 2,
           "status": "open",
           "lanes": [],
-          "lastUpdated": "2026-12-20T14:17:44.063Z"
+          "lastUpdated": "2026-12-20T18:38:44.237Z"
         },
         {
           "name": "East Security (PreCheck)",
-          "waitMinutes": 4,
+          "waitMinutes": 3,
           "status": "open",
           "lanes": [
             "TSA Pre✓"
           ],
-          "lastUpdated": "2026-12-20T14:17:44.063Z"
+          "lastUpdated": "2026-12-20T18:38:44.237Z"
         },
         {
           "name": "West Security",
           "waitMinutes": 2,
           "status": "open",
           "lanes": [],
-          "lastUpdated": "2026-12-20T14:17:44.063Z"
+          "lastUpdated": "2026-12-20T18:38:44.237Z"
         },
         {
           "name": "West Security (PreCheck)",
-          "waitMinutes": 3,
+          "waitMinutes": 4,
           "status": "open",
           "lanes": [
             "TSA Pre✓"
           ],
-          "lastUpdated": "2026-12-20T14:17:44.063Z"
+          "lastUpdated": "2026-12-20T18:38:44.237Z"
         },
         {
           "name": "North Security",
           "waitMinutes": null,
           "status": "closed",
           "lanes": [],
-          "lastUpdated": "2026-12-20T14:17:44.063Z"
+          "lastUpdated": "2026-12-20T18:38:44.237Z"
         }
       ],
       "error": null
@@ -844,17 +844,17 @@
       "checkpoints": [
         {
           "name": "Evans",
-          "waitMinutes": 8,
+          "waitMinutes": 6,
           "status": "open",
           "lanes": [],
-          "lastUpdated": "2026-12-20T14:17:44.762Z"
+          "lastUpdated": "2026-12-20T18:38:44.897Z"
         },
         {
           "name": "McNamara",
-          "waitMinutes": 8,
+          "waitMinutes": 5,
           "status": "open",
           "lanes": [],
-          "lastUpdated": "2026-12-20T14:17:44.762Z"
+          "lastUpdated": "2026-12-20T18:38:44.897Z"
         }
       ],
       "error": null
@@ -871,7 +871,7 @@
           "lanes": [
             "TSA Pre✓"
           ],
-          "lastUpdated": "2026-12-20T14:16:00Z"
+          "lastUpdated": "2026-12-20T18:37:00Z"
         },
         {
           "name": "Terminal A – All Gates (Standard)",
@@ -880,25 +880,25 @@
           "lanes": [
             "Standard"
           ],
-          "lastUpdated": "2026-12-20T14:16:00Z"
+          "lastUpdated": "2026-12-20T18:37:00Z"
         },
         {
           "name": "Terminal B – Gates 40-49 (TSA Pre✓)",
-          "waitMinutes": 13,
+          "waitMinutes": 1,
           "status": "open",
           "lanes": [
             "TSA Pre✓"
           ],
-          "lastUpdated": "2026-12-20T14:16:00Z"
+          "lastUpdated": "2026-12-20T18:37:00Z"
         },
         {
           "name": "Terminal B – Gates 40-49 (Standard)",
-          "waitMinutes": 23,
+          "waitMinutes": 3,
           "status": "open",
           "lanes": [
             "Standard"
           ],
-          "lastUpdated": "2026-12-20T14:16:00Z"
+          "lastUpdated": "2026-12-20T18:37:00Z"
         },
         {
           "name": "Terminal B – Gates 51-57 (TSA Pre✓)",
@@ -907,16 +907,16 @@
           "lanes": [
             "TSA Pre✓"
           ],
-          "lastUpdated": "2026-12-20T14:17:44.13Z"
+          "lastUpdated": "2026-12-20T18:38:23.423Z"
         },
         {
           "name": "Terminal B – Gates 51-57 (Standard)",
-          "waitMinutes": 5,
+          "waitMinutes": 1,
           "status": "open",
           "lanes": [
             "Standard"
           ],
-          "lastUpdated": "2026-12-20T14:16:00Z"
+          "lastUpdated": "2026-12-20T18:37:00Z"
         },
         {
           "name": "Terminal B – Gates 60-68 (TSA Pre✓)",
@@ -925,25 +925,25 @@
           "lanes": [
             "TSA Pre✓"
           ],
-          "lastUpdated": "2026-12-20T14:17:44.13Z"
+          "lastUpdated": "2026-12-20T18:38:23.423Z"
         },
         {
           "name": "Terminal B – Gates 60-68 (Standard)",
-          "waitMinutes": 5,
+          "waitMinutes": 6,
           "status": "open",
           "lanes": [
             "Standard"
           ],
-          "lastUpdated": "2026-12-20T14:16:00Z"
+          "lastUpdated": "2026-12-20T18:37:00Z"
         },
         {
           "name": "Terminal C – All Gates (Standard)",
-          "waitMinutes": 21,
+          "waitMinutes": 13,
           "status": "open",
           "lanes": [
             "Standard"
           ],
-          "lastUpdated": "2026-12-20T14:17:04.867Z"
+          "lastUpdated": "2026-12-20T18:38:04.357Z"
         },
         {
           "name": "Terminal C – All Gates (TSA Pre✓)",
@@ -952,7 +952,7 @@
           "lanes": [
             "TSA Pre✓"
           ],
-          "lastUpdated": "2026-12-20T14:17:04.867Z"
+          "lastUpdated": "2026-12-20T18:38:04.357Z"
         }
       ],
       "error": null
@@ -971,12 +971,12 @@
       "checkpoints": [
         {
           "name": "HOU Checkpoint",
-          "waitMinutes": 8,
+          "waitMinutes": 11,
           "status": "open",
           "lanes": [
             "Standard"
           ],
-          "lastUpdated": "2026-12-20T14:13:11.000Z"
+          "lastUpdated": "2026-12-20T18:36:11.000Z"
         },
         {
           "name": "HOU Checkpoint",
@@ -985,7 +985,7 @@
           "lanes": [
             "TSA Pre✓"
           ],
-          "lastUpdated": "2026-12-20T14:08:10.000Z"
+          "lastUpdated": "2026-12-20T18:35:12.000Z"
         }
       ],
       "error": null
@@ -1009,25 +1009,25 @@
           "lanes": [
             "Standard"
           ],
-          "lastUpdated": "2026-12-20T14:15:11.000Z"
+          "lastUpdated": "2026-12-20T18:36:11.000Z"
         },
         {
           "name": "IAH Terminal A North Checkpoint",
-          "waitMinutes": 3,
+          "waitMinutes": 14,
           "status": "open",
           "lanes": [
             "TSA Pre✓"
           ],
-          "lastUpdated": "2026-12-20T14:02:11.000Z"
+          "lastUpdated": "2026-12-20T18:36:11.000Z"
         },
         {
           "name": "IAH Terminal A South Standard",
-          "waitMinutes": 10,
+          "waitMinutes": 5,
           "status": "open",
           "lanes": [
             "Standard"
           ],
-          "lastUpdated": "2026-12-20T14:15:11.000Z"
+          "lastUpdated": "2026-12-20T18:34:11.000Z"
         },
         {
           "name": "IAH Terminal B",
@@ -1076,48 +1076,48 @@
         },
         {
           "name": "IAH Terminal C North Premier",
-          "waitMinutes": 10,
+          "waitMinutes": 3,
           "status": "open",
           "lanes": [
             "Standard"
           ],
-          "lastUpdated": "2026-12-20T14:14:11.000Z"
+          "lastUpdated": "2026-12-20T18:35:12.000Z"
         },
         {
           "name": "IAH Terminal C South Standard",
-          "waitMinutes": 16,
+          "waitMinutes": 9,
           "status": "open",
           "lanes": [
             "Standard"
           ],
-          "lastUpdated": "2026-12-20T14:15:11.000Z"
+          "lastUpdated": "2026-12-20T18:34:11.000Z"
         },
         {
           "name": "IAH Terminal D Standard",
-          "waitMinutes": 22,
+          "waitMinutes": 5,
           "status": "open",
           "lanes": [
             "Standard"
           ],
-          "lastUpdated": "2026-12-20T14:13:11.000Z"
+          "lastUpdated": "2026-12-20T17:19:11.000Z"
         },
         {
           "name": "IAH Terminal E Standard",
-          "waitMinutes": 19,
+          "waitMinutes": 7,
           "status": "open",
           "lanes": [
             "Standard"
           ],
-          "lastUpdated": "2026-12-20T14:15:11.000Z"
+          "lastUpdated": "2026-12-20T18:35:12.000Z"
         },
         {
           "name": "IAH Terminal E Checkpoint",
-          "waitMinutes": 11,
+          "waitMinutes": 5,
           "status": "open",
           "lanes": [
             "TSA Pre✓"
           ],
-          "lastUpdated": "2026-12-20T14:12:11.000Z"
+          "lastUpdated": "2026-12-20T17:57:10.000Z"
         }
       ],
       "error": null
@@ -1129,10 +1129,10 @@
       "checkpoints": [
         {
           "name": "JAX Checkpoint",
-          "waitMinutes": 3,
+          "waitMinutes": 15,
           "status": "open",
           "lanes": [],
-          "lastUpdated": "2026-12-20T14:17:44.356Z"
+          "lastUpdated": "2026-12-20T18:38:44.515Z"
         },
         {
           "name": "JAX Checkpoint",
@@ -1141,16 +1141,16 @@
           "lanes": [
             "Priority"
           ],
-          "lastUpdated": "2026-12-20T14:17:44.356Z"
+          "lastUpdated": "2026-12-20T18:38:44.515Z"
         },
         {
           "name": "JAX Checkpoint",
-          "waitMinutes": 2,
+          "waitMinutes": 3,
           "status": "open",
           "lanes": [
             "TSA Pre✓"
           ],
-          "lastUpdated": "2026-12-20T14:17:44.356Z"
+          "lastUpdated": "2026-12-20T18:38:44.515Z"
         }
       ],
       "error": null
@@ -1162,21 +1162,21 @@
       "checkpoints": [
         {
           "name": "Terminal 1 – All Gates (Priority)",
-          "waitMinutes": 2,
+          "waitMinutes": 3,
           "status": "open",
           "lanes": [
             "Priority"
           ],
-          "lastUpdated": "2026-12-20T14:17:44.847Z"
+          "lastUpdated": "2026-12-20T18:38:44.582Z"
         },
         {
           "name": "Terminal 1 – All Gates (Standard)",
-          "waitMinutes": 28,
+          "waitMinutes": 11,
           "status": "open",
           "lanes": [
             "Standard"
           ],
-          "lastUpdated": "2026-12-20T14:17:44.847Z"
+          "lastUpdated": "2026-12-20T18:38:44.582Z"
         },
         {
           "name": "Terminal 1 – All Gates (TSA Pre✓)",
@@ -1185,7 +1185,7 @@
           "lanes": [
             "TSA Pre✓"
           ],
-          "lastUpdated": "2026-12-20T14:17:44.847Z"
+          "lastUpdated": "2026-12-20T18:38:44.582Z"
         },
         {
           "name": "Terminal 4 – All Gates (CLEAR)",
@@ -1194,25 +1194,25 @@
           "lanes": [
             "CLEAR"
           ],
-          "lastUpdated": "2026-12-20T14:17:44.847Z"
+          "lastUpdated": "2026-12-20T18:38:44.582Z"
         },
         {
           "name": "Terminal 4 – All Gates (Standard)",
-          "waitMinutes": 0,
+          "waitMinutes": 22,
           "status": "open",
           "lanes": [
             "Standard"
           ],
-          "lastUpdated": "2026-12-20T14:17:44.847Z"
+          "lastUpdated": "2026-12-20T18:38:44.582Z"
         },
         {
           "name": "Terminal 4 – All Gates (TSA Pre✓)",
-          "waitMinutes": 1,
+          "waitMinutes": 4,
           "status": "open",
           "lanes": [
             "TSA Pre✓"
           ],
-          "lastUpdated": "2026-12-20T14:17:44.847Z"
+          "lastUpdated": "2026-12-20T18:38:44.582Z"
         },
         {
           "name": "Terminal 5 – All Gates (Priority)",
@@ -1221,25 +1221,25 @@
           "lanes": [
             "Priority"
           ],
-          "lastUpdated": "2026-12-20T14:17:44.847Z"
+          "lastUpdated": "2026-12-20T18:38:44.582Z"
         },
         {
           "name": "Terminal 5 – All Gates (Standard)",
-          "waitMinutes": 18,
+          "waitMinutes": 26,
           "status": "open",
           "lanes": [
             "Standard"
           ],
-          "lastUpdated": "2026-12-20T14:17:44.847Z"
+          "lastUpdated": "2026-12-20T18:38:44.582Z"
         },
         {
           "name": "Terminal 5 – All Gates (TSA Pre✓)",
-          "waitMinutes": 12,
+          "waitMinutes": 4,
           "status": "open",
           "lanes": [
             "TSA Pre✓"
           ],
-          "lastUpdated": "2026-12-20T14:17:44.847Z"
+          "lastUpdated": "2026-12-20T18:38:44.582Z"
         },
         {
           "name": "Terminal 8 – All Gates (Priority)",
@@ -1248,25 +1248,25 @@
           "lanes": [
             "Priority"
           ],
-          "lastUpdated": "2026-12-20T14:17:44.847Z"
+          "lastUpdated": "2026-12-20T18:38:44.582Z"
         },
         {
           "name": "Terminal 8 – All Gates (Standard)",
-          "waitMinutes": 39,
+          "waitMinutes": 23,
           "status": "open",
           "lanes": [
             "Standard"
           ],
-          "lastUpdated": "2026-12-20T14:17:44.847Z"
+          "lastUpdated": "2026-12-20T18:38:44.582Z"
         },
         {
           "name": "Terminal 8 – All Gates (TSA Pre✓)",
-          "waitMinutes": 10,
+          "waitMinutes": 7,
           "status": "open",
           "lanes": [
             "TSA Pre✓"
           ],
-          "lastUpdated": "2026-12-20T14:17:44.847Z"
+          "lastUpdated": "2026-12-20T18:38:44.582Z"
         }
       ],
       "error": null
@@ -1283,70 +1283,70 @@
           "lanes": [
             "Standard"
           ],
-          "lastUpdated": "2026-12-20T14:17:44.268Z"
+          "lastUpdated": "2026-12-20T18:38:44.429Z"
         },
         {
           "name": "T1 - A/B Gates (PreCheck)",
-          "waitMinutes": 3,
+          "waitMinutes": 1,
           "status": "open",
           "lanes": [
             "TSA Pre✓"
           ],
-          "lastUpdated": "2026-12-20T14:17:44.268Z"
+          "lastUpdated": "2026-12-20T18:38:44.429Z"
         },
         {
           "name": "T1 - C Gates",
-          "waitMinutes": 4,
+          "waitMinutes": 2,
           "status": "open",
           "lanes": [
             "Standard"
           ],
-          "lastUpdated": "2026-12-20T14:17:44.268Z"
+          "lastUpdated": "2026-12-20T18:38:44.429Z"
         },
         {
           "name": "T1 - C Gates (PreCheck)",
-          "waitMinutes": 2,
+          "waitMinutes": 5,
           "status": "open",
           "lanes": [
             "TSA Pre✓"
           ],
-          "lastUpdated": "2026-12-20T14:17:44.268Z"
+          "lastUpdated": "2026-12-20T18:38:44.429Z"
         },
         {
           "name": "T1 - C/D Gates",
-          "waitMinutes": 3,
+          "waitMinutes": 10,
           "status": "open",
           "lanes": [
             "Standard"
           ],
-          "lastUpdated": "2026-12-20T14:17:44.268Z"
+          "lastUpdated": "2026-12-20T18:38:44.429Z"
         },
         {
           "name": "T1 - C/D Gates (PreCheck)",
+          "waitMinutes": 4,
+          "status": "open",
+          "lanes": [
+            "TSA Pre✓"
+          ],
+          "lastUpdated": "2026-12-20T18:38:44.429Z"
+        },
+        {
+          "name": "T3 - D/E Gates",
+          "waitMinutes": 13,
+          "status": "open",
+          "lanes": [
+            "Standard"
+          ],
+          "lastUpdated": "2026-12-20T18:38:44.429Z"
+        },
+        {
+          "name": "T3 - D/E Gates (PreCheck)",
           "waitMinutes": 3,
           "status": "open",
           "lanes": [
             "TSA Pre✓"
           ],
-          "lastUpdated": "2026-12-20T14:17:44.268Z"
-        },
-        {
-          "name": "T3 - D/E Gates",
-          "waitMinutes": 2,
-          "status": "open",
-          "lanes": [
-            "Standard"
-          ],
-          "lastUpdated": "2026-12-20T14:17:44.268Z"
-        },
-        {
-          "name": "T3 - D/E Gates (PreCheck)",
-          "waitMinutes": 2,
-          "status": "open",
-          "lanes": [
-            "TSA Pre✓"
-          ],
-          "lastUpdated": "2026-12-20T14:17:44.268Z"
+          "lastUpdated": "2026-12-20T18:38:44.429Z"
         }
       ],
       "error": null
@@ -1365,39 +1365,39 @@
       "checkpoints": [
         {
           "name": "Terminal B – All Gates (Standard)",
+          "waitMinutes": 3,
+          "status": "open",
+          "lanes": [
+            "Standard"
+          ],
+          "lastUpdated": "2026-12-20T18:35:00Z"
+        },
+        {
+          "name": "Terminal B – All Gates (TSA Pre✓)",
+          "waitMinutes": 4,
+          "status": "open",
+          "lanes": [
+            "TSA Pre✓"
+          ],
+          "lastUpdated": "2026-12-20T18:35:00Z"
+        },
+        {
+          "name": "Terminal C – All Gates (TSA Pre✓)",
+          "waitMinutes": 5,
+          "status": "open",
+          "lanes": [
+            "TSA Pre✓"
+          ],
+          "lastUpdated": "2026-12-20T18:36:00Z"
+        },
+        {
+          "name": "Terminal C – All Gates (Standard)",
           "waitMinutes": 2,
           "status": "open",
           "lanes": [
             "Standard"
           ],
-          "lastUpdated": "2026-12-20T14:14:00Z"
-        },
-        {
-          "name": "Terminal B – All Gates (TSA Pre✓)",
-          "waitMinutes": 1,
-          "status": "open",
-          "lanes": [
-            "TSA Pre✓"
-          ],
-          "lastUpdated": "2026-12-20T14:14:00Z"
-        },
-        {
-          "name": "Terminal C – All Gates (TSA Pre✓)",
-          "waitMinutes": 1,
-          "status": "open",
-          "lanes": [
-            "TSA Pre✓"
-          ],
-          "lastUpdated": "2026-12-20T14:14:00Z"
-        },
-        {
-          "name": "Terminal C – All Gates (Standard)",
-          "waitMinutes": 5,
-          "status": "open",
-          "lanes": [
-            "Standard"
-          ],
-          "lastUpdated": "2026-12-20T14:14:00Z"
+          "lastUpdated": "2026-12-20T18:35:00Z"
         }
       ],
       "error": null
@@ -1409,51 +1409,51 @@
       "checkpoints": [
         {
           "name": "South (Gates C230-C254)",
-          "waitMinutes": 13,
+          "waitMinutes": 12,
           "status": "open",
           "lanes": [],
-          "lastUpdated": "2026-12-20T14:14:15.000Z"
+          "lastUpdated": "2026-12-20T18:34:16.000Z"
         },
         {
           "name": "South (Gates C230-C254)",
+          "waitMinutes": 2,
+          "status": "open",
+          "lanes": [
+            "TSA Pre✓"
+          ],
+          "lastUpdated": "2026-12-20T18:34:16.000Z"
+        },
+        {
+          "name": "West (Gates 1-59)",
+          "waitMinutes": 6,
+          "status": "open",
+          "lanes": [],
+          "lastUpdated": "2026-12-20T18:34:16.000Z"
+        },
+        {
+          "name": "West (Gates 1-59)",
+          "waitMinutes": 2,
+          "status": "open",
+          "lanes": [
+            "TSA Pre✓"
+          ],
+          "lastUpdated": "2026-12-20T18:34:16.000Z"
+        },
+        {
+          "name": "East (Gates 70-129)",
           "waitMinutes": 4,
           "status": "open",
           "lanes": [
             "TSA Pre✓"
           ],
-          "lastUpdated": "2026-12-20T14:14:15.000Z"
-        },
-        {
-          "name": "West (Gates 1-59)",
-          "waitMinutes": 10,
-          "status": "open",
-          "lanes": [],
-          "lastUpdated": "2026-12-20T14:14:15.000Z"
-        },
-        {
-          "name": "West (Gates 1-59)",
-          "waitMinutes": 3,
-          "status": "open",
-          "lanes": [
-            "TSA Pre✓"
-          ],
-          "lastUpdated": "2026-12-20T14:14:15.000Z"
-        },
-        {
-          "name": "East (Gates 70-129)",
-          "waitMinutes": 5,
-          "status": "open",
-          "lanes": [
-            "TSA Pre✓"
-          ],
-          "lastUpdated": "2026-12-20T14:14:15.000Z"
+          "lastUpdated": "2026-12-20T18:34:16.000Z"
         },
         {
           "name": "East (Gates 70-129)",
           "waitMinutes": 14,
           "status": "open",
           "lanes": [],
-          "lastUpdated": "2026-12-20T14:14:15.000Z"
+          "lastUpdated": "2026-12-20T18:34:16.000Z"
         }
       ],
       "error": null
@@ -1474,19 +1474,19 @@
         },
         {
           "name": "1 (D1–D60)",
-          "waitMinutes": 6,
+          "waitMinutes": 4,
           "status": "open",
           "lanes": [
             "TSA Pre✓"
           ],
-          "lastUpdated": "2026-12-20T14:16:15Z"
+          "lastUpdated": "2026-12-20T18:36:16Z"
         },
         {
           "name": "10 (J2–J18, H3–H17)",
-          "waitMinutes": 15,
+          "waitMinutes": 4,
           "status": "open",
           "lanes": [],
-          "lastUpdated": "2026-12-20T14:16:15Z"
+          "lastUpdated": "2026-12-20T18:36:16Z"
         },
         {
           "name": "10 (J2–J18, H3–H17)",
@@ -1499,19 +1499,19 @@
         },
         {
           "name": "2 (D1–D60)",
-          "waitMinutes": 9,
+          "waitMinutes": 11,
           "status": "open",
           "lanes": [],
-          "lastUpdated": "2026-12-20T14:16:15Z"
+          "lastUpdated": "2026-12-20T18:36:16Z"
         },
         {
           "name": "2 (D1–D60)",
-          "waitMinutes": 3,
+          "waitMinutes": 7,
           "status": "open",
           "lanes": [
             "Priority"
           ],
-          "lastUpdated": "2026-12-20T14:16:15Z"
+          "lastUpdated": "2026-12-20T18:36:16Z"
         },
         {
           "name": "2 (D1–D60)",
@@ -1524,10 +1524,10 @@
         },
         {
           "name": "3 (D1–D60)",
-          "waitMinutes": 15,
+          "waitMinutes": 19,
           "status": "open",
           "lanes": [],
-          "lastUpdated": "2026-12-20T14:16:15Z"
+          "lastUpdated": "2026-12-20T18:36:16Z"
         },
         {
           "name": "3 (D1–D60)",
@@ -1540,10 +1540,10 @@
         },
         {
           "name": "4 (D1–D60, E1–E33)",
-          "waitMinutes": 9,
+          "waitMinutes": 7,
           "status": "open",
           "lanes": [],
-          "lastUpdated": "2026-12-20T14:16:15Z"
+          "lastUpdated": "2026-12-20T18:36:16Z"
         },
         {
           "name": "4 (D1–D60, E1–E33)",
@@ -1556,19 +1556,19 @@
         },
         {
           "name": "5 (E1–E33, D1–D60)",
-          "waitMinutes": 3,
+          "waitMinutes": 2,
           "status": "open",
           "lanes": [
             "CLEAR"
           ],
-          "lastUpdated": "2026-12-20T14:16:15Z"
+          "lastUpdated": "2026-12-20T18:36:16Z"
         },
         {
           "name": "5 (E1–E33, D1–D60)",
-          "waitMinutes": 37,
+          "waitMinutes": 2,
           "status": "open",
           "lanes": [],
-          "lastUpdated": "2026-12-20T14:16:15Z"
+          "lastUpdated": "2026-12-20T18:36:16Z"
         },
         {
           "name": "5 (E1–E33, D1–D60)",
@@ -1581,35 +1581,35 @@
         },
         {
           "name": "5 (E1–E33, D1–D60)",
-          "waitMinutes": 3,
+          "waitMinutes": 2,
           "status": "open",
           "lanes": [
             "TSA Pre✓"
           ],
-          "lastUpdated": "2026-12-20T14:16:15Z"
+          "lastUpdated": "2026-12-20T18:36:16Z"
         },
         {
           "name": "6 (F1–F23)",
-          "waitMinutes": 23,
+          "waitMinutes": 9,
           "status": "open",
           "lanes": [],
-          "lastUpdated": "2026-12-20T14:16:15Z"
+          "lastUpdated": "2026-12-20T18:36:16Z"
         },
         {
           "name": "6 (F1–F23)",
-          "waitMinutes": 5,
+          "waitMinutes": 2,
           "status": "open",
           "lanes": [
             "Priority"
           ],
-          "lastUpdated": "2026-12-20T14:16:15Z"
+          "lastUpdated": "2026-12-20T18:36:16Z"
         },
         {
           "name": "7 (G1–G19)",
-          "waitMinutes": 14,
+          "waitMinutes": 3,
           "status": "open",
           "lanes": [],
-          "lastUpdated": "2026-12-20T14:16:15Z"
+          "lastUpdated": "2026-12-20T18:36:16Z"
         },
         {
           "name": "7 (G1–G19)",
@@ -1618,73 +1618,73 @@
           "lanes": [
             "Priority"
           ],
-          "lastUpdated": "2026-12-20T14:16:15Z"
+          "lastUpdated": "2026-12-20T18:36:16Z"
         },
         {
           "name": "8 (H3–H17, J2–J18)",
-          "waitMinutes": 2,
+          "waitMinutes": 4,
           "status": "open",
           "lanes": [
             "CLEAR"
           ],
-          "lastUpdated": "2026-12-20T14:16:15Z"
+          "lastUpdated": "2026-12-20T18:36:16Z"
         },
         {
           "name": "8 (H3–H17, J2–J18)",
           "waitMinutes": 20,
           "status": "open",
           "lanes": [],
-          "lastUpdated": "2026-12-20T14:16:15Z"
+          "lastUpdated": "2026-12-20T18:36:16Z"
         },
         {
           "name": "8 (H3–H17, J2–J18)",
-          "waitMinutes": 6,
+          "waitMinutes": 7,
           "status": "open",
           "lanes": [
             "Priority"
           ],
-          "lastUpdated": "2026-12-20T14:16:15Z"
+          "lastUpdated": "2026-12-20T18:36:16Z"
         },
         {
           "name": "8 (H3–H17, J2–J18)",
-          "waitMinutes": 2,
+          "waitMinutes": 4,
           "status": "open",
           "lanes": [
             "TSA Pre✓"
           ],
-          "lastUpdated": "2026-12-20T14:16:15Z"
+          "lastUpdated": "2026-12-20T18:36:16Z"
         },
         {
           "name": "9 (H3–H17, J2–J18)",
-          "waitMinutes": 12,
+          "waitMinutes": 3,
           "status": "open",
           "lanes": [
             "CLEAR"
           ],
-          "lastUpdated": "2026-12-20T14:16:15Z"
+          "lastUpdated": "2026-12-20T18:36:16Z"
         },
         {
           "name": "9 (H3–H17, J2–J18)",
-          "waitMinutes": 13,
+          "waitMinutes": 3,
           "status": "open",
           "lanes": [],
-          "lastUpdated": "2026-12-20T14:16:15Z"
+          "lastUpdated": "2026-12-20T18:36:16Z"
         },
         {
           "name": "9 (H3–H17, J2–J18)",
-          "waitMinutes": 11,
+          "waitMinutes": 2,
           "status": "open",
           "lanes": [
             "Priority"
           ],
-          "lastUpdated": "2026-12-20T14:16:15Z"
+          "lastUpdated": "2026-12-20T18:36:16Z"
         },
         {
           "name": "FIS",
-          "waitMinutes": 16,
+          "waitMinutes": 3,
           "status": "open",
           "lanes": [],
-          "lastUpdated": "2026-12-20T14:16:15Z"
+          "lastUpdated": "2026-12-20T18:36:16Z"
         },
         {
           "name": "FIS",
@@ -1705,30 +1705,30 @@
       "checkpoints": [
         {
           "name": "T1 North",
-          "waitMinutes": 10,
-          "status": "open",
-          "lanes": [
-            "all passengers"
-          ],
-          "lastUpdated": "2026-12-20T14:17:44.401Z"
-        },
-        {
-          "name": "T1 South",
-          "waitMinutes": 15,
-          "status": "open",
-          "lanes": [
-            "all passengers"
-          ],
-          "lastUpdated": "2026-12-20T14:17:44.401Z"
-        },
-        {
-          "name": "T2 Checkpoint 1",
           "waitMinutes": 5,
           "status": "open",
           "lanes": [
             "all passengers"
           ],
-          "lastUpdated": "2026-12-20T14:17:44.401Z"
+          "lastUpdated": "2026-12-20T18:38:44.625Z"
+        },
+        {
+          "name": "T1 South",
+          "waitMinutes": 5,
+          "status": "open",
+          "lanes": [
+            "all passengers"
+          ],
+          "lastUpdated": "2026-12-20T18:38:44.626Z"
+        },
+        {
+          "name": "T2 Checkpoint 1",
+          "waitMinutes": 10,
+          "status": "open",
+          "lanes": [
+            "all passengers"
+          ],
+          "lastUpdated": "2026-12-20T18:38:44.626Z"
         },
         {
           "name": "T2 Checkpoint 2",
@@ -1737,7 +1737,7 @@
           "lanes": [
             "PreCheck MSP Reserve"
           ],
-          "lastUpdated": "2026-12-20T14:17:44.401Z"
+          "lastUpdated": "2026-12-20T18:38:44.626Z"
         }
       ],
       "error": null
@@ -1754,7 +1754,7 @@
           "lanes": [
             "Standard"
           ],
-          "lastUpdated": "2026-12-20T14:17:43.502Z"
+          "lastUpdated": "2026-12-20T18:38:43.741Z"
         },
         {
           "name": "Concourse B (North)",
@@ -1763,7 +1763,7 @@
           "lanes": [
             "Standard"
           ],
-          "lastUpdated": "2026-12-20T14:17:43.502Z"
+          "lastUpdated": "2026-12-20T18:38:43.741Z"
         }
       ],
       "error": null
@@ -1789,21 +1789,21 @@
       "checkpoints": [
         {
           "name": "Checkpoint B/C",
-          "waitMinutes": 30,
+          "waitMinutes": 9,
           "status": "open",
           "lanes": [
             "Standard"
           ],
-          "lastUpdated": "2026-12-20T14:17:43.503Z"
+          "lastUpdated": "2026-12-20T18:38:43.742Z"
         },
         {
           "name": "Checkpoint B/C",
-          "waitMinutes": 7,
+          "waitMinutes": 4,
           "status": "open",
           "lanes": [
             "TSA Pre✓"
           ],
-          "lastUpdated": "2026-12-20T14:17:43.503Z"
+          "lastUpdated": "2026-12-20T18:38:43.742Z"
         },
         {
           "name": "Checkpoint D/E",
@@ -1812,7 +1812,7 @@
           "lanes": [
             "Standard"
           ],
-          "lastUpdated": "2026-12-20T14:17:43.503Z"
+          "lastUpdated": "2026-12-20T18:38:43.742Z"
         },
         {
           "name": "Checkpoint D/E",
@@ -1821,7 +1821,7 @@
           "lanes": [
             "TSA Pre✓"
           ],
-          "lastUpdated": "2026-12-20T14:17:43.503Z"
+          "lastUpdated": "2026-12-20T18:38:43.742Z"
         }
       ],
       "error": null
@@ -1836,14 +1836,14 @@
           "waitMinutes": 3,
           "status": "open",
           "lanes": [],
-          "lastUpdated": "2026-12-20T14:17:44.955Z"
+          "lastUpdated": "2026-12-20T18:38:45.060Z"
         },
         {
           "name": "Terminal A-East",
           "waitMinutes": 3,
           "status": "open",
           "lanes": [],
-          "lastUpdated": "2026-12-20T14:17:44.955Z"
+          "lastUpdated": "2026-12-20T18:38:45.060Z"
         },
         {
           "name": "Terminal A-East",
@@ -1852,28 +1852,28 @@
           "lanes": [
             "TSA Pre✓"
           ],
-          "lastUpdated": "2026-12-20T14:17:44.955Z"
+          "lastUpdated": "2026-12-20T18:38:45.060Z"
         },
         {
           "name": "Terminal B",
-          "waitMinutes": 5,
+          "waitMinutes": 4,
           "status": "open",
           "lanes": [],
-          "lastUpdated": "2026-12-20T14:17:44.955Z"
+          "lastUpdated": "2026-12-20T18:38:45.060Z"
         },
         {
           "name": "Terminal C",
-          "waitMinutes": 4,
+          "waitMinutes": 3,
           "status": "open",
           "lanes": [],
-          "lastUpdated": "2026-12-20T14:17:44.955Z"
+          "lastUpdated": "2026-12-20T18:38:45.060Z"
         },
         {
           "name": "Terminal D/E",
-          "waitMinutes": 4,
+          "waitMinutes": 5,
           "status": "open",
           "lanes": [],
-          "lastUpdated": "2026-12-20T14:17:44.955Z"
+          "lastUpdated": "2026-12-20T18:38:45.060Z"
         },
         {
           "name": "Terminal D/E",
@@ -1882,14 +1882,14 @@
           "lanes": [
             "TSA Pre✓"
           ],
-          "lastUpdated": "2026-12-20T14:17:44.955Z"
+          "lastUpdated": "2026-12-20T18:38:45.060Z"
         },
         {
           "name": "Terminal F",
           "waitMinutes": 3,
           "status": "open",
           "lanes": [],
-          "lastUpdated": "2026-12-20T14:17:44.955Z"
+          "lastUpdated": "2026-12-20T18:38:45.060Z"
         }
       ],
       "error": null
@@ -1901,12 +1901,12 @@
       "checkpoints": [
         {
           "name": "T3",
-          "waitMinutes": 7,
+          "waitMinutes": 11,
           "status": "open",
           "lanes": [
             "Standard"
           ],
-          "lastUpdated": "2026-12-20T14:13:00Z"
+          "lastUpdated": "2026-12-20T18:34:00Z"
         },
         {
           "name": "T4 Checkpoint A",
@@ -1915,25 +1915,25 @@
           "lanes": [
             "Standard"
           ],
-          "lastUpdated": "2026-12-20T14:13:00Z"
+          "lastUpdated": "2026-12-20T18:36:00Z"
         },
         {
           "name": "T4 Checkpoint B",
-          "waitMinutes": 14,
+          "waitMinutes": 11,
           "status": "open",
           "lanes": [
             "Standard"
           ],
-          "lastUpdated": "2026-12-20T14:12:00Z"
+          "lastUpdated": "2026-12-20T18:34:00Z"
         },
         {
           "name": "T4 Checkpoint C",
-          "waitMinutes": 8,
+          "waitMinutes": 9,
           "status": "open",
           "lanes": [
             "Standard"
           ],
-          "lastUpdated": "2026-12-20T14:13:00Z"
+          "lastUpdated": "2026-12-20T18:35:00Z"
         },
         {
           "name": "T4 Checkpoint D",
@@ -1942,7 +1942,7 @@
           "lanes": [
             "Standard"
           ],
-          "lastUpdated": "2026-12-20T14:13:00Z"
+          "lastUpdated": "2026-12-20T18:35:00Z"
         }
       ],
       "error": null
@@ -1975,7 +1975,7 @@
             "TSA Pre✓",
             "CLEAR"
           ],
-          "lastUpdated": "2026-12-20T14:16:21.970Z"
+          "lastUpdated": "2026-12-20T18:37:21.927Z"
         },
         {
           "name": "Checkpoint 2",
@@ -1988,38 +1988,38 @@
         },
         {
           "name": "Checkpoint 3",
-          "waitMinutes": 12,
+          "waitMinutes": 3,
           "status": "open",
           "lanes": [
             "General",
             "TSA Pre✓",
             "Premium"
           ],
-          "lastUpdated": "2026-12-20T14:16:22.047Z"
+          "lastUpdated": "2026-12-20T18:37:21.990Z"
         },
         {
           "name": "Checkpoint 4",
-          "waitMinutes": 15,
+          "waitMinutes": 6,
           "status": "open",
           "lanes": [
             "General",
             "Premium",
             "Visitor Pass"
           ],
-          "lastUpdated": "2026-12-20T14:17:10.677Z"
+          "lastUpdated": "2026-12-20T18:37:22.163Z"
         },
         {
           "name": "Checkpoint 5",
-          "waitMinutes": 4,
+          "waitMinutes": 3,
           "status": "open",
           "lanes": [
             "TSA Pre✓"
           ],
-          "lastUpdated": "2026-12-20T14:16:22.120Z"
+          "lastUpdated": "2026-12-20T18:37:22.350Z"
         },
         {
           "name": "Checkpoint 6",
-          "waitMinutes": 25,
+          "waitMinutes": 15,
           "status": "open",
           "lanes": [
             "General",
@@ -2027,7 +2027,7 @@
             "Premium",
             "CLEAR"
           ],
-          "lastUpdated": "2026-12-20T14:17:15.397Z"
+          "lastUpdated": "2026-12-20T18:08:30.657Z"
         }
       ],
       "error": null
@@ -2039,7 +2039,7 @@
       "checkpoints": [
         {
           "name": "Checkpoint A",
-          "waitMinutes": 0,
+          "waitMinutes": 25,
           "status": "open",
           "lanes": [
             "Standard"
@@ -2048,7 +2048,7 @@
         },
         {
           "name": "Checkpoint A (PreCheck)",
-          "waitMinutes": 0,
+          "waitMinutes": 2,
           "status": "open",
           "lanes": [
             "TSA Pre✓"
@@ -2057,7 +2057,7 @@
         },
         {
           "name": "Checkpoint B - Departure Level",
-          "waitMinutes": 4,
+          "waitMinutes": 2,
           "status": "open",
           "lanes": [
             "Standard"
@@ -2066,7 +2066,7 @@
         },
         {
           "name": "Checkpoint B - Mezzanine Level (PreCheck)",
-          "waitMinutes": 4,
+          "waitMinutes": 1,
           "status": "open",
           "lanes": [
             "TSA Pre✓"
@@ -2075,7 +2075,7 @@
         },
         {
           "name": "Checkpoint D",
-          "waitMinutes": 7,
+          "waitMinutes": 1,
           "status": "open",
           "lanes": [
             "Standard"
@@ -2084,7 +2084,7 @@
         },
         {
           "name": "Checkpoint D (PreCheck)",
-          "waitMinutes": 11,
+          "waitMinutes": 2,
           "status": "open",
           "lanes": [
             "TSA Pre✓"
@@ -2093,7 +2093,7 @@
         },
         {
           "name": "Checkpoint F",
-          "waitMinutes": 16,
+          "waitMinutes": 14,
           "status": "open",
           "lanes": [
             "Standard"
@@ -2102,7 +2102,7 @@
         },
         {
           "name": "Checkpoint F (PreCheck)",
-          "waitMinutes": 10,
+          "waitMinutes": 5,
           "status": "open",
           "lanes": [
             "TSA Pre✓"
@@ -2137,12 +2137,12 @@
       "checkpoints": [
         {
           "name": "Security Checkpoint",
-          "waitMinutes": 19,
+          "waitMinutes": 13,
           "status": "open",
           "lanes": [
             "Standard"
           ],
-          "lastUpdated": "2026-12-20T14:17:44.723Z"
+          "lastUpdated": "2026-12-20T18:38:44.920Z"
         }
       ],
       "error": null
